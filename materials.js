@@ -1,5 +1,5 @@
 const MATERIALS={
-  "version": "full-9-methods-2026-11-30",
+  "version": "full-11-grey-packaging",
   "sequence": [
     "个人情况",
     "风险规避",
